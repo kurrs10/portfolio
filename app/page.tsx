@@ -297,7 +297,7 @@ export default function Portfolio() {
               I also build software myself. I've shipped a live web app and this portfolio site using Claude Code and modern web tools. That changes how I work — I can prototype in days, speak the language of engineering without translation, and validate ideas before anyone writes a line of production code.
             </p>
             <p>
-              I'm based in Colorado Springs, CO, open to remote, and looking for my next challenge — wherever that takes me.
+              I'm based in Colorado Springs, CO, where I'm a Digital Product Manager at Allstate working on Azure cloud technologies.
             </p>
           </div>
           <div className="space-y-4">
@@ -315,10 +315,10 @@ export default function Portfolio() {
             </div>
             <div className="rounded-2xl p-6" style={{ backgroundColor: '#fff', border: '1px solid #ddeedd' }}>
               <p className="text-xs font-semibold uppercase tracking-wider mb-3" style={{ color: '#5a9e6f' }}>
-                What I'm looking for
+                What I'm drawn to
               </p>
               <div className="flex flex-wrap gap-2">
-                {['Remote-friendly', 'Product Manager', 'Consumer or B2B', 'Mission-driven', 'High-impact team'].map((tag) => (
+                {['Cloud platforms', 'Consumer & B2B products', 'Mission-driven work', 'High-impact teams', 'Building with AI'].map((tag) => (
                   <span
                     key={tag}
                     className="text-xs px-3 py-1 rounded-full font-medium"
@@ -688,7 +688,7 @@ export default function Portfolio() {
       <section id="contact" className="max-w-5xl mx-auto px-6 py-16 border-t" style={{ borderColor: '#ddeedd' }}>
         <h2 className="text-3xl font-bold mb-4" style={{ color: '#1a2e1a' }}>Get in Touch</h2>
         <p className="text-base mb-8 max-w-xl" style={{ color: '#3d5a3e' }}>
-          I'm actively looking for my next PM role. If you're building something meaningful and want a data-driven PM who can also prototype with AI — let's talk.
+          Always happy to connect with fellow PMs, builders, and former colleagues. Reach out anytime.
         </p>
         <div className="flex flex-wrap gap-4">
           <button
